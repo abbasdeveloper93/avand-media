@@ -1,16 +1,16 @@
 {
   "ref": "AVS-0007",
   "title": "Video",
-  "at": "2026-12-11 13:56:20",
+  "at": "2026-12-11 13:56:55",
   "files": [
     {
       "name": "Vabastegi.MOV",
       "size": 151220698,
       "parts_total": 4,
-      "parts_done": 0,
-      "state": "pending",
-      "error": null
+      "parts_done": 1,
+      "state": "error",
+      "error": "ارتباط با GitHub برقرار نشد: ('Connection broken: IncompleteRead(0 bytes read, 167 more expected)', IncompleteRead(0 bytes read, 167 more expected))"
     }
   ],
-  "error": null
+  "error": "Vabastegi.MOV: ارتباط با GitHub برقرار نشد: ('Connection broken: IncompleteRead(0 bytes read, 167 more expected)', IncompleteRead(0 bytes read, 167 more expected))"
 }

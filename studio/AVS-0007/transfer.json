@@ -1,13 +1,21 @@
 {
   "ref": "AVS-0007",
   "title": "Video",
-  "at": "2026-12-11 13:58:47",
+  "at": "2026-12-11 14:00:43",
   "files": [
     {
       "name": "Vabastegi.MOV",
       "size": 151220698,
       "parts_total": 4,
       "parts_done": 4,
+      "part_size": 41943040,
+      "part_shas": [
+        "b4f69b92a86af917de732edc567f7807300417dc",
+        "72763e13ebb2d1253a2f968ac63f92c0a504bd26",
+        "68c75326354847e2d56d1b9db185d86f9c0c66ee",
+        "2172edf5f873ad03a7bcf4127dd1fafded0c6eec"
+      ],
+      "path": "studio/AVS-0007/raw/r1_01_Vabastegi.mov",
       "state": "done",
       "error": null
     }

@@ -1,0 +1,49 @@
+{
+  "ref": "AVS-0007",
+  "title": "Video",
+  "status": "edit_requested",
+  "round": 1,
+  "edited_dir": "studio/AVS-0007/edited/r1",
+  "content_type": "reel",
+  "content_type_label": "ریلز اینستاگرام",
+  "aspect": "9:16",
+  "target_duration_sec": null,
+  "platforms": [
+    "اینستاگرام"
+  ],
+  "options": {
+    "opt_clean_voice": "پاک‌سازی و بهبود صدا",
+    "opt_subtitles": "زیرنویس فارسی",
+    "opt_frame": "قاب و تم رنگی آوند",
+    "opt_animation": "انیمیشن و افکت‌های متنی",
+    "opt_music": "موسیقی پس‌زمینه",
+    "opt_sfx": "افکت صوتی",
+    "opt_logo": "لوگوی آوند و آدرس پیج در پایان",
+    "opt_safe_area": "همه متن‌ها در محدوده امن وسط کادر",
+    "opt_hook": "شروع قلاب‌دار و جذاب (چند ثانیه اول)",
+    "opt_caption": "نوشتن کپشن و هشتگ"
+  },
+  "brief": "",
+  "feedback": "",
+  "feedback_history": [],
+  "deadline": null,
+  "publish_date": null,
+  "raw_files": [
+    {
+      "name": "Vabastegi.MOV",
+      "path": "studio/AVS-0007/raw/r1_01_Vabastegi.mov",
+      "round": 1,
+      "size": 151220698,
+      "mimetype": "video/quicktime",
+      "parts": [
+        "studio/AVS-0007/raw/r1_01_Vabastegi.mov.part001",
+        "studio/AVS-0007/raw/r1_01_Vabastegi.mov.part002",
+        "studio/AVS-0007/raw/r1_01_Vabastegi.mov.part003",
+        "studio/AVS-0007/raw/r1_01_Vabastegi.mov.part004"
+      ]
+    }
+  ],
+  "parts_note": "Big files are split: join with  cat <path>.part* > <path>  (parts sort correctly).",
+  "odoo_url": "https://avandflow.com/odoo/avand-studio/7",
+  "protocol": "Put edited files in edited_dir (files over 95 MB as name.part001, name.part002 ...), then write edited_dir/done.json ({\"notes\": \"...\", \"caption\": \"...\", \"hashtags\": \"...\"}) as the LAST step."
+}

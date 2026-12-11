@@ -7,7 +7,7 @@ Each job lives in `studio/<REF>/` (e.g. `studio/AVS-0003/`).
 studio/AVS-0003/
   job.json              # written by Odoo: brief, options, round, status, feedback, raw file list
   raw/r1_01_xxx.mp4     # raw files uploaded by the owner (no size limit in Odoo)
-  raw/r1_02_big.mp4.part001, .part002 ...   # files over 90 MB are byte-split by Odoo
+  raw/r1_02_big.mp4.part001, .part002 ...   # files over 40 MB are byte-split by Odoo
   edited/r1/...         # written by the editor (Claude) for round 1
   edited/r1/done.json   # LAST file the editor writes → Odoo imports the round
 ```

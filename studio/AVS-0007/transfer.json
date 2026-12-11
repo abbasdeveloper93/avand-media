@@ -1,0 +1,16 @@
+{
+  "ref": "AVS-0007",
+  "title": "Video",
+  "at": "2026-12-11 13:56:20",
+  "files": [
+    {
+      "name": "Vabastegi.MOV",
+      "size": 151220698,
+      "parts_total": 4,
+      "parts_done": 0,
+      "state": "pending",
+      "error": null
+    }
+  ],
+  "error": null
+}

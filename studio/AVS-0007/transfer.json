@@ -1,7 +1,7 @@
 {
   "ref": "AVS-0007",
   "title": "Video",
-  "at": "2026-12-11 14:03:09",
+  "at": "2026-12-11 14:04:33",
   "files": [
     {
       "name": "Vabastegi.MOV",
@@ -20,5 +20,5 @@
       "error": null
     }
   ],
-  "error": "ثبت نهایی در GitHub: 'ir.config_parameter' object has no attribute 'get_param'"
+  "error": null
 }

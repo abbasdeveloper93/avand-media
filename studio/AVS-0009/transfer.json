@@ -1,0 +1,41 @@
+{
+  "ref": "AVS-0009",
+  "title": "IMG_4743",
+  "at": "2026-12-12 15:13:39",
+  "files": [
+    {
+      "name": "IMG_4743.mov",
+      "size": 353286687,
+      "parts_total": 9,
+      "parts_done": 0,
+      "part_size": 41943040,
+      "part_shas": [],
+      "path": "studio/AVS-0009/raw/r1_01_IMG_4743.mov",
+      "state": "pending",
+      "error": null
+    },
+    {
+      "name": "IMG_4740.mov",
+      "size": 218149065,
+      "parts_total": 6,
+      "parts_done": 0,
+      "part_size": 41943040,
+      "part_shas": [],
+      "path": "studio/AVS-0009/raw/r1_02_IMG_4740.mov",
+      "state": "pending",
+      "error": null
+    },
+    {
+      "name": "IMG_4739.mov",
+      "size": 43599986,
+      "parts_total": 2,
+      "parts_done": 0,
+      "part_size": 41943040,
+      "part_shas": [],
+      "path": "studio/AVS-0009/raw/r1_03_IMG_4739.mov",
+      "state": "pending",
+      "error": null
+    }
+  ],
+  "error": null
+}

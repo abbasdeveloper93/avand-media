@@ -1,7 +1,7 @@
 {
   "ref": "AVS-0009",
   "title": "IMG_4743",
-  "at": "2026-12-12 15:17:31",
+  "at": "2026-12-12 15:17:48",
   "files": [
     {
       "name": "IMG_4743.mov",
@@ -28,11 +28,12 @@
       "name": "IMG_4740.mov",
       "size": 218149065,
       "parts_total": 6,
-      "parts_done": 2,
+      "parts_done": 3,
       "part_size": 41943040,
       "part_shas": [
         "a97b247e1f80d8cde4a7d39fb33e30526dd7f2af",
-        "4e11b463b9cdb2b589a5f11d2282f6922eae3925"
+        "4e11b463b9cdb2b589a5f11d2282f6922eae3925",
+        "ff759923976904b9b328623aaef6cab02d6f12be"
       ],
       "path": "studio/AVS-0009/raw/r1_02_IMG_4740.mov",
       "state": "pending",

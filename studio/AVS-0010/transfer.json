@@ -1,0 +1,85 @@
+{
+  "ref": "AVS-0010",
+  "title": "IMG_4748",
+  "at": "2026-12-15 13:34:43",
+  "files": [
+    {
+      "name": "IMG_4748.mov",
+      "size": 14732448,
+      "parts_total": 1,
+      "parts_done": 0,
+      "part_size": 41943040,
+      "part_shas": [],
+      "path": "studio/AVS-0010/raw/r1_01_IMG_4748.mov",
+      "state": "pending",
+      "error": null
+    },
+    {
+      "name": "IMG_4750.mov",
+      "size": 33605579,
+      "parts_total": 1,
+      "parts_done": 0,
+      "part_size": 41943040,
+      "part_shas": [],
+      "path": "studio/AVS-0010/raw/r1_02_IMG_4750.mov",
+      "state": "pending",
+      "error": null
+    },
+    {
+      "name": "IMG_4751.mov",
+      "size": 13077996,
+      "parts_total": 1,
+      "parts_done": 0,
+      "part_size": 41943040,
+      "part_shas": [],
+      "path": "studio/AVS-0010/raw/r1_03_IMG_4751.mov",
+      "state": "pending",
+      "error": null
+    },
+    {
+      "name": "IMG_4749.mov",
+      "size": 5234552,
+      "parts_total": 1,
+      "parts_done": 0,
+      "part_size": 41943040,
+      "part_shas": [],
+      "path": "studio/AVS-0010/raw/r1_04_IMG_4749.mov",
+      "state": "pending",
+      "error": null
+    },
+    {
+      "name": "IMG_4752.mov",
+      "size": 10429216,
+      "parts_total": 1,
+      "parts_done": 0,
+      "part_size": 41943040,
+      "part_shas": [],
+      "path": "studio/AVS-0010/raw/r1_05_IMG_4752.mov",
+      "state": "pending",
+      "error": null
+    },
+    {
+      "name": "IMG_4753.mov",
+      "size": 5346542,
+      "parts_total": 1,
+      "parts_done": 0,
+      "part_size": 41943040,
+      "part_shas": [],
+      "path": "studio/AVS-0010/raw/r1_06_IMG_4753.mov",
+      "state": "pending",
+      "error": null
+    },
+    {
+      "name": "IMG_4754.mov",
+      "size": 11049750,
+      "parts_total": 1,
+      "parts_done": 0,
+      "part_size": 41943040,
+      "part_shas": [],
+      "path": "studio/AVS-0010/raw/r1_07_IMG_4754.mov",
+      "state": "pending",
+      "error": null
+    }
+  ],
+  "error": null
+}

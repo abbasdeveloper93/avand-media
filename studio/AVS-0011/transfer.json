@@ -1,13 +1,13 @@
 {
   "ref": "AVS-0011",
   "title": "انجامش میدیم",
-  "at": "2026-12-16 18:11:01",
+  "at": "2026-12-16 18:11:10",
   "files": [
     {
       "name": "IMG_4766.mov",
       "size": 257282118,
       "parts_total": 7,
-      "parts_done": 6,
+      "parts_done": 7,
       "part_size": 41943040,
       "part_shas": [
         "f7697144f5a000bb09c3b59c184b13f7b731cd25",
@@ -15,7 +15,8 @@
         "b6a47f3567b4e37ccd875dead6852dee03ad7175",
         "33ba56a80b5b811f138a811e12e53ad62ee004d3",
         "e6aee11332b88b750c39ac7131fd7d4089ef164f",
-        "0caaee7eb8bf8f59d840b07334f33b4afb4b713d"
+        "0caaee7eb8bf8f59d840b07334f33b4afb4b713d",
+        "cf17658e4f26854eb834c30cf08ce848fc652273"
       ],
       "path": "studio/AVS-0011/raw/r1_01_IMG_4766.mov",
       "state": "error",

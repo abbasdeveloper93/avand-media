@@ -1,18 +1,21 @@
 {
   "ref": "AVS-0011",
   "title": "انجامش میدیم",
-  "at": "2026-12-16 18:08:25",
+  "at": "2026-12-16 18:09:44",
   "files": [
     {
       "name": "IMG_4766.mov",
       "size": 257282118,
       "parts_total": 7,
-      "parts_done": 0,
+      "parts_done": 2,
       "part_size": 41943040,
-      "part_shas": [],
+      "part_shas": [
+        "f7697144f5a000bb09c3b59c184b13f7b731cd25",
+        "5d4db32a6f96a106293105cf74bdbbc7bf618686"
+      ],
       "path": "studio/AVS-0011/raw/r1_01_IMG_4766.mov",
       "state": "error",
-      "error": "ارتباط با GitHub برقرار نشد: ('Connection broken: IncompleteRead(0 bytes read, 167 more expected)', IncompleteRead(0 bytes read, 167 more expected))"
+      "error": "GitHub 502: Server Error"
     },
     {
       "name": "IMG_4767.mov",
@@ -31,5 +34,5 @@
       "error": null
     }
   ],
-  "error": "IMG_4766.mov: ارتباط با GitHub برقرار نشد: ('Connection broken: IncompleteRead(0 bytes read, 167 more expected)', IncompleteRead(0 bytes read, 167 more expected))"
+  "error": "IMG_4766.mov: GitHub 502: Server Error"
 }

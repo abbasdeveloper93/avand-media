@@ -1,7 +1,7 @@
 {
   "ref": "AVS-0011",
   "title": "انجامش میدیم",
-  "at": "2026-12-16 18:04:13",
+  "at": "2026-12-16 18:04:48",
   "files": [
     {
       "name": "IMG_4766.mov",
@@ -11,8 +11,8 @@
       "part_size": 41943040,
       "part_shas": [],
       "path": "studio/AVS-0011/raw/r1_01_IMG_4766.mov",
-      "state": "pending",
-      "error": null
+      "state": "error",
+      "error": "ارتباط با GitHub برقرار نشد: ('Connection aborted.', TimeoutError('The write operation timed out'))"
     },
     {
       "name": "IMG_4767.mov",
@@ -26,5 +26,5 @@
       "error": null
     }
   ],
-  "error": null
+  "error": "IMG_4766.mov: ارتباط با GitHub برقرار نشد: ('Connection aborted.', TimeoutError('The write operation timed out'))"
 }

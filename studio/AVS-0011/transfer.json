@@ -1,7 +1,7 @@
 {
   "ref": "AVS-0011",
   "title": "انجامش میدیم",
-  "at": "2026-12-16 18:07:17",
+  "at": "2026-12-16 18:08:25",
   "files": [
     {
       "name": "IMG_4766.mov",
@@ -27,7 +27,7 @@
         "2fd21337cad8b648b2e84aa352ca5502b18e5f03"
       ],
       "path": "studio/AVS-0011/raw/r1_02_IMG_4767.mov",
-      "state": "pending",
+      "state": "done",
       "error": null
     }
   ],

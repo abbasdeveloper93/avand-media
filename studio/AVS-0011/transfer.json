@@ -1,21 +1,24 @@
 {
   "ref": "AVS-0011",
   "title": "انجامش میدیم",
-  "at": "2026-12-16 18:09:47",
+  "at": "2026-12-16 18:10:42",
   "files": [
     {
       "name": "IMG_4766.mov",
       "size": 257282118,
       "parts_total": 7,
-      "parts_done": 2,
+      "parts_done": 5,
       "part_size": 41943040,
       "part_shas": [
         "f7697144f5a000bb09c3b59c184b13f7b731cd25",
-        "5d4db32a6f96a106293105cf74bdbbc7bf618686"
+        "5d4db32a6f96a106293105cf74bdbbc7bf618686",
+        "b6a47f3567b4e37ccd875dead6852dee03ad7175",
+        "33ba56a80b5b811f138a811e12e53ad62ee004d3",
+        "e6aee11332b88b750c39ac7131fd7d4089ef164f"
       ],
       "path": "studio/AVS-0011/raw/r1_01_IMG_4766.mov",
       "state": "error",
-      "error": "GitHub 502: Server Error"
+      "error": null
     },
     {
       "name": "IMG_4767.mov",
@@ -34,5 +37,5 @@
       "error": null
     }
   ],
-  "error": "IMG_4766.mov: GitHub 502: Server Error"
+  "error": null
 }

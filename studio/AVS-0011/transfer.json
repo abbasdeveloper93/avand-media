@@ -1,7 +1,7 @@
 {
   "ref": "AVS-0011",
   "title": "انجامش میدیم",
-  "at": "2026-12-16 18:04:48",
+  "at": "2026-12-16 18:06:33",
   "files": [
     {
       "name": "IMG_4766.mov",
@@ -18,13 +18,18 @@
       "name": "IMG_4767.mov",
       "size": 163738598,
       "parts_total": 4,
-      "parts_done": 0,
+      "parts_done": 4,
       "part_size": 41943040,
-      "part_shas": [],
+      "part_shas": [
+        "c2ecb5897bcb26b6bb7312bd0872cd115a6d6171",
+        "e0bf95e5950a16b39e25b44efca398173f589851",
+        "11da26f4c59c386cc968dc63c50acd1dfb6d0d4b",
+        "2fd21337cad8b648b2e84aa352ca5502b18e5f03"
+      ],
       "path": "studio/AVS-0011/raw/r1_02_IMG_4767.mov",
       "state": "pending",
       "error": null
     }
   ],
-  "error": "IMG_4766.mov: ارتباط با GitHub برقرار نشد: ('Connection aborted.', TimeoutError('The write operation timed out'))"
+  "error": null
 }

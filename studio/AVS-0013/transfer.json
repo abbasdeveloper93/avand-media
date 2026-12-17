@@ -1,37 +1,47 @@
 {
   "ref": "AVS-0013",
   "title": "IMG_6362",
-  "at": "2026-12-17 13:00:46",
+  "at": "2026-12-17 13:02:49",
   "files": [
     {
       "name": "IMG_6362.mov",
       "size": 38374250,
       "parts_total": 1,
-      "parts_done": 0,
+      "parts_done": 1,
       "part_size": 41943040,
-      "part_shas": [],
+      "part_shas": [
+        "9d17c7f96b4da7beca842cd997b61317db5fdfa5"
+      ],
       "path": "studio/AVS-0013/raw/r1_01_IMG_6362.mov",
-      "state": "pending",
+      "state": "done",
       "error": null
     },
     {
       "name": "IMG_6366.mov",
       "size": 66690050,
       "parts_total": 2,
-      "parts_done": 0,
+      "parts_done": 2,
       "part_size": 41943040,
-      "part_shas": [],
+      "part_shas": [
+        "8bb1eccfbe20d7538abcc366290197219b1c6a33",
+        "e823eefe1a28bee01d529ab7afc4eb89d7867091"
+      ],
       "path": "studio/AVS-0013/raw/r1_02_IMG_6366.mov",
-      "state": "pending",
+      "state": "done",
       "error": null
     },
     {
       "name": "IMG_6365.mov",
       "size": 196751732,
       "parts_total": 5,
-      "parts_done": 0,
+      "parts_done": 4,
       "part_size": 41943040,
-      "part_shas": [],
+      "part_shas": [
+        "78f1605af35875b138df4924e9b688dcbc21b8c4",
+        "76b10ccc0f824a9334c20dfcad680806d8cd7fa0",
+        "f32ccae7b1642c396cf71d475ff3ee9db7a40350",
+        "24e2a2b01f8a5d78f52bd78430066a09d1d468e9"
+      ],
       "path": "studio/AVS-0013/raw/r1_03_IMG_6365.mov",
       "state": "pending",
       "error": null

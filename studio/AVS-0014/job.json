@@ -1,0 +1,148 @@
+{
+  "ref": "AVS-0014",
+  "title": "IMG_0392",
+  "status": "edit_requested",
+  "round": 1,
+  "edited_dir": "studio/AVS-0014/edited/r1",
+  "content_type": "reel",
+  "content_type_label": "ریلز اینستاگرام",
+  "aspect": "9:16",
+  "target_duration_sec": null,
+  "platforms": [
+    "اینستاگرام"
+  ],
+  "options": {
+    "opt_clean_voice": "پاک‌سازی و بهبود صدا",
+    "opt_subtitles": "زیرنویس فارسی",
+    "opt_frame": "قاب و تم رنگی آوند",
+    "opt_animation": "انیمیشن و افکت‌های متنی",
+    "opt_music": "موسیقی پس‌زمینه",
+    "opt_sfx": "افکت صوتی",
+    "opt_logo": "لوگوی آوند و آدرس پیج در پایان",
+    "opt_safe_area": "همه متن‌ها در محدوده امن وسط کادر",
+    "opt_hook": "شروع قلاب‌دار و جذاب (چند ثانیه اول)",
+    "opt_caption": "نوشتن کپشن و هشتگ"
+  },
+  "brief": "",
+  "feedback": "",
+  "feedback_history": [],
+  "deadline": null,
+  "publish_date": null,
+  "raw_files": [
+    {
+      "name": "IMG_0392.jpeg",
+      "path": "studio/AVS-0014/raw/r1_01_IMG_0392.jpeg",
+      "round": 1,
+      "size": 2048413,
+      "mimetype": "image/jpeg",
+      "parts": []
+    },
+    {
+      "name": "IMG_1286.jpeg",
+      "path": "studio/AVS-0014/raw/r1_02_IMG_1286.jpeg",
+      "round": 1,
+      "size": 2243182,
+      "mimetype": "image/jpeg",
+      "parts": []
+    },
+    {
+      "name": "2C5EEFD3-ED82-4E09-A1B8-AF9C1C3B6ED2.jpeg",
+      "path": "studio/AVS-0014/raw/r1_03_2C5EEFD3-ED82-4E09-A1B8-AF9C1C3B6ED2.jpeg",
+      "round": 1,
+      "size": 329162,
+      "mimetype": "image/jpeg",
+      "parts": []
+    },
+    {
+      "name": "IMG_3828.jpeg",
+      "path": "studio/AVS-0014/raw/r1_04_IMG_3828.jpeg",
+      "round": 1,
+      "size": 917077,
+      "mimetype": "image/jpeg",
+      "parts": []
+    },
+    {
+      "name": "IMG_1389.jpeg",
+      "path": "studio/AVS-0014/raw/r1_05_IMG_1389.jpeg",
+      "round": 1,
+      "size": 10527780,
+      "mimetype": "image/jpeg",
+      "parts": []
+    },
+    {
+      "name": "B82D33D8-18B5-4D30-9DB9-EC6F52FE1EE8.jpeg",
+      "path": "studio/AVS-0014/raw/r1_06_B82D33D8-18B5-4D30-9DB9-EC6F52FE1EE8.jpeg",
+      "round": 1,
+      "size": 505181,
+      "mimetype": "image/jpeg",
+      "parts": []
+    },
+    {
+      "name": "12039e131bd54bd7869727d914dc97d2.mov",
+      "path": "studio/AVS-0014/raw/r1_07_12039e131bd54bd7869727d914dc97d2.mov",
+      "round": 1,
+      "size": 4838330,
+      "mimetype": "video/quicktime",
+      "parts": []
+    },
+    {
+      "name": "d15da98326d24e108347dc15802757cb.mov",
+      "path": "studio/AVS-0014/raw/r1_08_d15da98326d24e108347dc15802757cb.mov",
+      "round": 1,
+      "size": 4880601,
+      "mimetype": "video/quicktime",
+      "parts": []
+    },
+    {
+      "name": "2818bf9c1cb640c695afc8fac866542e.mov",
+      "path": "studio/AVS-0014/raw/r1_09_2818bf9c1cb640c695afc8fac866542e.mov",
+      "round": 1,
+      "size": 3780716,
+      "mimetype": "video/quicktime",
+      "parts": []
+    },
+    {
+      "name": "D7C00D58-7A77-4601-9A8A-62F5B0A217B5.jpeg",
+      "path": "studio/AVS-0014/raw/r1_10_D7C00D58-7A77-4601-9A8A-62F5B0A217B5.jpeg",
+      "round": 1,
+      "size": 324406,
+      "mimetype": "image/jpeg",
+      "parts": []
+    },
+    {
+      "name": "6c5f133c63cb427791f56bd60affa8d4.mov",
+      "path": "studio/AVS-0014/raw/r1_11_6c5f133c63cb427791f56bd60affa8d4.mov",
+      "round": 1,
+      "size": 4782482,
+      "mimetype": "video/quicktime",
+      "parts": []
+    },
+    {
+      "name": "771B5382-B1A6-436A-9B07-27133A76C76A.jpeg",
+      "path": "studio/AVS-0014/raw/r1_12_771B5382-B1A6-436A-9B07-27133A76C76A.jpeg",
+      "round": 1,
+      "size": 529477,
+      "mimetype": "image/jpeg",
+      "parts": []
+    },
+    {
+      "name": "aacf85142b5a4c57a984c26b41209d6c.mov",
+      "path": "studio/AVS-0014/raw/r1_13_aacf85142b5a4c57a984c26b41209d6c.mov",
+      "round": 1,
+      "size": 3901787,
+      "mimetype": "video/quicktime",
+      "parts": []
+    },
+    {
+      "name": "5fe8b84b39344d19978d099b0039ae7b.mov",
+      "path": "studio/AVS-0014/raw/r1_14_5fe8b84b39344d19978d099b0039ae7b.mov",
+      "round": 1,
+      "size": 8093339,
+      "mimetype": "video/quicktime",
+      "parts": []
+    }
+  ],
+  "parts_note": "Big files are split: join with  cat <path>.part* > <path>  (parts sort correctly).",
+  "odoo_url": "https://avandflow.com/odoo/avand-studio/14",
+  "protocol": "Put edited files in edited_dir (files over 95 MB as name.part001, name.part002 ...), then write edited_dir/done.json ({\"notes\": \"...\", \"caption\": \"...\", \"hashtags\": \"...\"}) as the LAST step."
+}

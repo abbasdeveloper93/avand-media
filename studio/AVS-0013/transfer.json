@@ -1,7 +1,7 @@
 {
   "ref": "AVS-0013",
   "title": "IMG_6362",
-  "at": "2026-12-17 13:04:18",
+  "at": "2026-12-17 13:04:24",
   "files": [
     {
       "name": "IMG_6362.mov",
@@ -51,11 +51,12 @@
       "name": "IMG_6364.mov",
       "size": 84063426,
       "parts_total": 3,
-      "parts_done": 2,
+      "parts_done": 3,
       "part_size": 41943040,
       "part_shas": [
         "9e77d7328a6a6a6de08f181ef64954b07939a131",
-        "b44897b23eafb6e51e22ff30c59b8fadc6fc6f77"
+        "b44897b23eafb6e51e22ff30c59b8fadc6fc6f77",
+        "2b9cf98e098f6f804dc51d680b89964da88ec16e"
       ],
       "path": "studio/AVS-0013/raw/r1_04_IMG_6364.mov",
       "state": "pending",

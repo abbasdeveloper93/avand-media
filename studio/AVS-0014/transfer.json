@@ -1,0 +1,162 @@
+{
+  "ref": "AVS-0014",
+  "title": "IMG_0392",
+  "at": "2026-12-17 15:02:31",
+  "files": [
+    {
+      "name": "IMG_0392.jpeg",
+      "size": 2048413,
+      "parts_total": 1,
+      "parts_done": 0,
+      "part_size": 41943040,
+      "part_shas": [],
+      "path": "studio/AVS-0014/raw/r1_01_IMG_0392.jpeg",
+      "state": "pending",
+      "error": null
+    },
+    {
+      "name": "IMG_1286.jpeg",
+      "size": 2243182,
+      "parts_total": 1,
+      "parts_done": 0,
+      "part_size": 41943040,
+      "part_shas": [],
+      "path": "studio/AVS-0014/raw/r1_02_IMG_1286.jpeg",
+      "state": "pending",
+      "error": null
+    },
+    {
+      "name": "2C5EEFD3-ED82-4E09-A1B8-AF9C1C3B6ED2.jpeg",
+      "size": 329162,
+      "parts_total": 1,
+      "parts_done": 0,
+      "part_size": 41943040,
+      "part_shas": [],
+      "path": "studio/AVS-0014/raw/r1_03_2C5EEFD3-ED82-4E09-A1B8-AF9C1C3B6ED2.jpeg",
+      "state": "pending",
+      "error": null
+    },
+    {
+      "name": "IMG_3828.jpeg",
+      "size": 917077,
+      "parts_total": 1,
+      "parts_done": 0,
+      "part_size": 41943040,
+      "part_shas": [],
+      "path": "studio/AVS-0014/raw/r1_04_IMG_3828.jpeg",
+      "state": "pending",
+      "error": null
+    },
+    {
+      "name": "IMG_1389.jpeg",
+      "size": 10527780,
+      "parts_total": 1,
+      "parts_done": 0,
+      "part_size": 41943040,
+      "part_shas": [],
+      "path": "studio/AVS-0014/raw/r1_05_IMG_1389.jpeg",
+      "state": "pending",
+      "error": null
+    },
+    {
+      "name": "B82D33D8-18B5-4D30-9DB9-EC6F52FE1EE8.jpeg",
+      "size": 505181,
+      "parts_total": 1,
+      "parts_done": 0,
+      "part_size": 41943040,
+      "part_shas": [],
+      "path": "studio/AVS-0014/raw/r1_06_B82D33D8-18B5-4D30-9DB9-EC6F52FE1EE8.jpeg",
+      "state": "pending",
+      "error": null
+    },
+    {
+      "name": "12039e131bd54bd7869727d914dc97d2.mov",
+      "size": 4838330,
+      "parts_total": 1,
+      "parts_done": 0,
+      "part_size": 41943040,
+      "part_shas": [],
+      "path": "studio/AVS-0014/raw/r1_07_12039e131bd54bd7869727d914dc97d2.mov",
+      "state": "pending",
+      "error": null
+    },
+    {
+      "name": "d15da98326d24e108347dc15802757cb.mov",
+      "size": 4880601,
+      "parts_total": 1,
+      "parts_done": 0,
+      "part_size": 41943040,
+      "part_shas": [],
+      "path": "studio/AVS-0014/raw/r1_08_d15da98326d24e108347dc15802757cb.mov",
+      "state": "pending",
+      "error": null
+    },
+    {
+      "name": "2818bf9c1cb640c695afc8fac866542e.mov",
+      "size": 3780716,
+      "parts_total": 1,
+      "parts_done": 0,
+      "part_size": 41943040,
+      "part_shas": [],
+      "path": "studio/AVS-0014/raw/r1_09_2818bf9c1cb640c695afc8fac866542e.mov",
+      "state": "pending",
+      "error": null
+    },
+    {
+      "name": "D7C00D58-7A77-4601-9A8A-62F5B0A217B5.jpeg",
+      "size": 324406,
+      "parts_total": 1,
+      "parts_done": 0,
+      "part_size": 41943040,
+      "part_shas": [],
+      "path": "studio/AVS-0014/raw/r1_10_D7C00D58-7A77-4601-9A8A-62F5B0A217B5.jpeg",
+      "state": "pending",
+      "error": null
+    },
+    {
+      "name": "6c5f133c63cb427791f56bd60affa8d4.mov",
+      "size": 4782482,
+      "parts_total": 1,
+      "parts_done": 0,
+      "part_size": 41943040,
+      "part_shas": [],
+      "path": "studio/AVS-0014/raw/r1_11_6c5f133c63cb427791f56bd60affa8d4.mov",
+      "state": "pending",
+      "error": null
+    },
+    {
+      "name": "771B5382-B1A6-436A-9B07-27133A76C76A.jpeg",
+      "size": 529477,
+      "parts_total": 1,
+      "parts_done": 0,
+      "part_size": 41943040,
+      "part_shas": [],
+      "path": "studio/AVS-0014/raw/r1_12_771B5382-B1A6-436A-9B07-27133A76C76A.jpeg",
+      "state": "pending",
+      "error": null
+    },
+    {
+      "name": "aacf85142b5a4c57a984c26b41209d6c.mov",
+      "size": 3901787,
+      "parts_total": 1,
+      "parts_done": 0,
+      "part_size": 41943040,
+      "part_shas": [],
+      "path": "studio/AVS-0014/raw/r1_13_aacf85142b5a4c57a984c26b41209d6c.mov",
+      "state": "pending",
+      "error": null
+    },
+    {
+      "name": "5fe8b84b39344d19978d099b0039ae7b.mov",
+      "size": 8093339,
+      "parts_total": 1,
+      "parts_done": 0,
+      "part_size": 41943040,
+      "part_shas": [],
+      "path": "studio/AVS-0014/raw/r1_14_5fe8b84b39344d19978d099b0039ae7b.mov",
+      "state": "pending",
+      "error": null
+    }
+  ],
+  "error": null
+}

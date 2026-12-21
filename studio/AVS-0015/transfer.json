@@ -1,81 +1,96 @@
 {
   "ref": "AVS-0015",
   "title": "IMG_4796",
-  "at": "2026-12-21 11:44:07",
+  "at": "2026-12-21 11:46:17",
   "files": [
     {
       "name": "IMG_4796.mov",
       "size": 19273350,
       "parts_total": 1,
-      "parts_done": 0,
+      "parts_done": 1,
       "part_size": 41943040,
-      "part_shas": [],
+      "part_shas": [
+        "3eec806db94d92e016296a863303517adecca024"
+      ],
       "path": "studio/AVS-0015/raw/r1_01_IMG_4796.mov",
-      "state": "pending",
+      "state": "done",
       "error": null
     },
     {
       "name": "IMG_4797.mov",
       "size": 31808725,
       "parts_total": 1,
-      "parts_done": 0,
+      "parts_done": 1,
       "part_size": 41943040,
-      "part_shas": [],
+      "part_shas": [
+        "be4d13b6b67d74621775512019d22200471cf794"
+      ],
       "path": "studio/AVS-0015/raw/r1_02_IMG_4797.mov",
-      "state": "pending",
+      "state": "done",
       "error": null
     },
     {
       "name": "IMG_4799.mov",
       "size": 32590805,
       "parts_total": 1,
-      "parts_done": 0,
+      "parts_done": 1,
       "part_size": 41943040,
-      "part_shas": [],
+      "part_shas": [
+        "32102a14fa1ec9820250200146bed08bf201fc66"
+      ],
       "path": "studio/AVS-0015/raw/r1_03_IMG_4799.mov",
-      "state": "pending",
+      "state": "done",
       "error": null
     },
     {
       "name": "IMG_4801.mov",
       "size": 61641782,
       "parts_total": 2,
-      "parts_done": 0,
+      "parts_done": 2,
       "part_size": 41943040,
-      "part_shas": [],
+      "part_shas": [
+        "8f9f7a9ea3d8adbe4cc716fa6739ce592414b51a",
+        "f3f03e57097caf9cef57747382d90e07669f1f03"
+      ],
       "path": "studio/AVS-0015/raw/r1_04_IMG_4801.mov",
-      "state": "pending",
+      "state": "done",
       "error": null
     },
     {
       "name": "IMG_4804.mov",
       "size": 33659925,
       "parts_total": 1,
-      "parts_done": 0,
+      "parts_done": 1,
       "part_size": 41943040,
-      "part_shas": [],
+      "part_shas": [
+        "48c272e98f6c60ce81726857bf99295d6d768794"
+      ],
       "path": "studio/AVS-0015/raw/r1_05_IMG_4804.mov",
-      "state": "pending",
+      "state": "done",
       "error": null
     },
     {
       "name": "IMG_4805.mov",
       "size": 22991400,
       "parts_total": 1,
-      "parts_done": 0,
+      "parts_done": 1,
       "part_size": 41943040,
-      "part_shas": [],
+      "part_shas": [
+        "801c5e398191535059f427b5b7dee3cfc89b8b2a"
+      ],
       "path": "studio/AVS-0015/raw/r1_06_IMG_4805.mov",
-      "state": "pending",
+      "state": "done",
       "error": null
     },
     {
       "name": "IMG_4807.mov",
       "size": 21880925,
       "parts_total": 1,
-      "parts_done": 0,
+      "parts_done": 1,
       "part_size": 41943040,
-      "part_shas": [],
+      "part_shas": [
+        "25028b167d554fe41ee5f8a19e2b126814957514"
+      ],
       "path": "studio/AVS-0015/raw/r1_07_IMG_4807.mov",
       "state": "pending",
       "error": null

@@ -1,7 +1,7 @@
 {
   "ref": "AVS-0016",
   "title": "IMG_4812",
-  "at": "2026-12-23 08:34:15",
+  "at": "2026-12-23 08:35:54",
   "files": [
     {
       "name": "IMG_4812.mov",
@@ -18,68 +18,82 @@
       "name": "IMG_4819.mov",
       "size": 45800701,
       "parts_total": 2,
-      "parts_done": 0,
+      "parts_done": 2,
       "part_size": 41943040,
-      "part_shas": [],
+      "part_shas": [
+        "164bead38734acd99b6f8e7b62d2c8cd1855a27e",
+        "396b76cc2e722f061f28e935711b015c89526a0b"
+      ],
       "path": "studio/AVS-0016/raw/r1_02_IMG_4819.mov",
-      "state": "pending",
+      "state": "done",
       "error": null
     },
     {
       "name": "IMG_4829.mov",
       "size": 31127913,
       "parts_total": 1,
-      "parts_done": 0,
+      "parts_done": 1,
       "part_size": 41943040,
-      "part_shas": [],
+      "part_shas": [
+        "3df64df2fd85f2c4a0d557b866dcc9e93084c012"
+      ],
       "path": "studio/AVS-0016/raw/r1_03_IMG_4829.mov",
-      "state": "pending",
+      "state": "done",
       "error": null
     },
     {
       "name": "IMG_4831.mov",
       "size": 33762019,
       "parts_total": 1,
-      "parts_done": 0,
+      "parts_done": 1,
       "part_size": 41943040,
-      "part_shas": [],
+      "part_shas": [
+        "9775430017ab5a8db74d34e6daddec4158da37a4"
+      ],
       "path": "studio/AVS-0016/raw/r1_04_IMG_4831.mov",
-      "state": "pending",
+      "state": "done",
       "error": null
     },
     {
       "name": "IMG_4835.mov",
       "size": 25512858,
       "parts_total": 1,
-      "parts_done": 0,
+      "parts_done": 1,
       "part_size": 41943040,
-      "part_shas": [],
+      "part_shas": [
+        "1647107139e43f6cf18f11c8ab2596b1070f3891"
+      ],
       "path": "studio/AVS-0016/raw/r1_05_IMG_4835.mov",
-      "state": "pending",
+      "state": "done",
       "error": null
     },
     {
       "name": "IMG_4838.mov",
       "size": 44718732,
       "parts_total": 2,
-      "parts_done": 0,
+      "parts_done": 2,
       "part_size": 41943040,
-      "part_shas": [],
+      "part_shas": [
+        "e0a2e83f9449d49e57d20b027b6805e670bf29da",
+        "f743fcbf08bdda1a47a15530e1d3b7520eeab8bd"
+      ],
       "path": "studio/AVS-0016/raw/r1_06_IMG_4838.mov",
-      "state": "pending",
+      "state": "done",
       "error": null
     },
     {
       "name": "IMG_4843.mov",
       "size": 74489392,
       "parts_total": 2,
-      "parts_done": 0,
+      "parts_done": 1,
       "part_size": 41943040,
-      "part_shas": [],
+      "part_shas": [
+        "62f58fbe078f7db7307a5c7c1371f2424f6896d8"
+      ],
       "path": "studio/AVS-0016/raw/r1_07_IMG_4843.mov",
       "state": "pending",
       "error": null
     }
   ],
-  "error": "IMG_4812.mov: ارتباط با GitHub برقرار نشد: ('Connection aborted.', TimeoutError('The write operation timed out'))"
+  "error": null
 }

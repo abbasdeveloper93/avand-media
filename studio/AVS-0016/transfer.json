@@ -1,7 +1,7 @@
 {
   "ref": "AVS-0016",
   "title": "IMG_4812",
-  "at": "2026-12-23 08:36:19",
+  "at": "2026-12-23 08:36:39",
   "files": [
     {
       "name": "IMG_4812.mov",
@@ -14,7 +14,7 @@
         "9dd697cb8d1500b101d8cfbc1071968504322400"
       ],
       "path": "studio/AVS-0016/raw/r1_01_IMG_4812.mov",
-      "state": "error",
+      "state": "done",
       "error": null
     },
     {
@@ -94,9 +94,9 @@
         "62f58fbe078f7db7307a5c7c1371f2424f6896d8"
       ],
       "path": "studio/AVS-0016/raw/r1_07_IMG_4843.mov",
-      "state": "pending",
-      "error": null
+      "state": "error",
+      "error": "GitHub 502: Server Error"
     }
   ],
-  "error": null
+  "error": "IMG_4843.mov: GitHub 502: Server Error"
 }

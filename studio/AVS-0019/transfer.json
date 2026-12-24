@@ -1,0 +1,107 @@
+{
+  "ref": "AVS-0019",
+  "title": "IMG_4861",
+  "at": "2026-12-24 22:17:55",
+  "files": [
+    {
+      "name": "IMG_4861.mov",
+      "size": 31294254,
+      "parts_total": 1,
+      "parts_done": 0,
+      "part_size": 41943040,
+      "part_shas": [],
+      "path": "studio/AVS-0019/raw/r1_01_IMG_4861.mov",
+      "state": "pending",
+      "error": null
+    },
+    {
+      "name": "IMG_4863.mov",
+      "size": 27815108,
+      "parts_total": 1,
+      "parts_done": 0,
+      "part_size": 41943040,
+      "part_shas": [],
+      "path": "studio/AVS-0019/raw/r1_02_IMG_4863.mov",
+      "state": "pending",
+      "error": null
+    },
+    {
+      "name": "IMG_4867.mov",
+      "size": 33565842,
+      "parts_total": 1,
+      "parts_done": 0,
+      "part_size": 41943040,
+      "part_shas": [],
+      "path": "studio/AVS-0019/raw/r1_03_IMG_4867.mov",
+      "state": "pending",
+      "error": null
+    },
+    {
+      "name": "IMG_4868.mov",
+      "size": 32721327,
+      "parts_total": 1,
+      "parts_done": 0,
+      "part_size": 41943040,
+      "part_shas": [],
+      "path": "studio/AVS-0019/raw/r1_04_IMG_4868.mov",
+      "state": "pending",
+      "error": null
+    },
+    {
+      "name": "IMG_4869.mov",
+      "size": 41605131,
+      "parts_total": 1,
+      "parts_done": 0,
+      "part_size": 41943040,
+      "part_shas": [],
+      "path": "studio/AVS-0019/raw/r1_05_IMG_4869.mov",
+      "state": "pending",
+      "error": null
+    },
+    {
+      "name": "IMG_4870.mov",
+      "size": 27181345,
+      "parts_total": 1,
+      "parts_done": 0,
+      "part_size": 41943040,
+      "part_shas": [],
+      "path": "studio/AVS-0019/raw/r1_06_IMG_4870.mov",
+      "state": "pending",
+      "error": null
+    },
+    {
+      "name": "IMG_4871.mov",
+      "size": 36196261,
+      "parts_total": 1,
+      "parts_done": 0,
+      "part_size": 41943040,
+      "part_shas": [],
+      "path": "studio/AVS-0019/raw/r1_07_IMG_4871.mov",
+      "state": "pending",
+      "error": null
+    },
+    {
+      "name": "IMG_4872.mov",
+      "size": 36488241,
+      "parts_total": 1,
+      "parts_done": 0,
+      "part_size": 41943040,
+      "part_shas": [],
+      "path": "studio/AVS-0019/raw/r1_08_IMG_4872.mov",
+      "state": "pending",
+      "error": null
+    },
+    {
+      "name": "IMG_4877.mov",
+      "size": 57975036,
+      "parts_total": 2,
+      "parts_done": 0,
+      "part_size": 41943040,
+      "part_shas": [],
+      "path": "studio/AVS-0019/raw/r1_09_IMG_4877.mov",
+      "state": "pending",
+      "error": null
+    }
+  ],
+  "error": null
+}

@@ -1,7 +1,7 @@
 {
   "ref": "AVS-0018",
   "title": "IMG_4847",
-  "at": "2026-12-24 15:24:43",
+  "at": "2026-12-24 15:25:18",
   "files": [
     {
       "name": "IMG_4847.mov",
@@ -110,5 +110,5 @@
       "error": null
     }
   ],
-  "error": null
+  "error": "IMG_4848.mov: ارتباط با GitHub برقرار نشد: ('Connection aborted.', TimeoutError('The write operation timed out'))"
 }

@@ -1,0 +1,114 @@
+{
+  "ref": "AVS-0018",
+  "title": "IMG_4847",
+  "status": "edit_requested",
+  "round": 1,
+  "edited_dir": "studio/AVS-0018/edited/r1",
+  "content_type": "reel",
+  "content_type_label": "ریلز اینستاگرام",
+  "aspect": "9:16",
+  "target_duration_sec": null,
+  "platforms": [
+    "اینستاگرام"
+  ],
+  "options": {
+    "opt_clean_voice": "پاک‌سازی و بهبود صدا",
+    "opt_subtitles": "زیرنویس فارسی",
+    "opt_frame": "قاب و تم رنگی آوند",
+    "opt_animation": "انیمیشن و افکت‌های متنی",
+    "opt_music": "موسیقی پس‌زمینه",
+    "opt_sfx": "افکت صوتی",
+    "opt_logo": "لوگوی آوند و آدرس پیج در پایان",
+    "opt_safe_area": "همه متن‌ها در محدوده امن وسط کادر",
+    "opt_hook": "شروع قلاب‌دار و جذاب (چند ثانیه اول)",
+    "opt_caption": "نوشتن کپشن و هشتگ"
+  },
+  "brief": "",
+  "feedback": "",
+  "feedback_history": [],
+  "deadline": null,
+  "publish_date": null,
+  "raw_files": [
+    {
+      "name": "IMG_4847.mov",
+      "path": "studio/AVS-0018/raw/r1_01_IMG_4847.mov",
+      "round": 1,
+      "size": 25213876,
+      "mimetype": "video/quicktime",
+      "parts": []
+    },
+    {
+      "name": "IMG_4848.mov",
+      "path": "studio/AVS-0018/raw/r1_02_IMG_4848.mov",
+      "round": 1,
+      "size": 39385652,
+      "mimetype": "video/quicktime",
+      "parts": []
+    },
+    {
+      "name": "IMG_4849.mov",
+      "path": "studio/AVS-0018/raw/r1_03_IMG_4849.mov",
+      "round": 1,
+      "size": 45433164,
+      "mimetype": "video/quicktime",
+      "parts": [
+        "studio/AVS-0018/raw/r1_03_IMG_4849.mov.part001",
+        "studio/AVS-0018/raw/r1_03_IMG_4849.mov.part002"
+      ]
+    },
+    {
+      "name": "IMG_4850.mov",
+      "path": "studio/AVS-0018/raw/r1_04_IMG_4850.mov",
+      "round": 1,
+      "size": 41684865,
+      "mimetype": "video/quicktime",
+      "parts": []
+    },
+    {
+      "name": "IMG_4851.mov",
+      "path": "studio/AVS-0018/raw/r1_05_IMG_4851.mov",
+      "round": 1,
+      "size": 40399005,
+      "mimetype": "video/quicktime",
+      "parts": []
+    },
+    {
+      "name": "IMG_4854.mov",
+      "path": "studio/AVS-0018/raw/r1_06_IMG_4854.mov",
+      "round": 1,
+      "size": 25887311,
+      "mimetype": "video/quicktime",
+      "parts": []
+    },
+    {
+      "name": "IMG_4856.mov",
+      "path": "studio/AVS-0018/raw/r1_07_IMG_4856.mov",
+      "round": 1,
+      "size": 25846915,
+      "mimetype": "video/quicktime",
+      "parts": []
+    },
+    {
+      "name": "IMG_4857.mov",
+      "path": "studio/AVS-0018/raw/r1_08_IMG_4857.mov",
+      "round": 1,
+      "size": 76498779,
+      "mimetype": "video/quicktime",
+      "parts": [
+        "studio/AVS-0018/raw/r1_08_IMG_4857.mov.part001",
+        "studio/AVS-0018/raw/r1_08_IMG_4857.mov.part002"
+      ]
+    },
+    {
+      "name": "IMG_4859.mov",
+      "path": "studio/AVS-0018/raw/r1_09_IMG_4859.mov",
+      "round": 1,
+      "size": 29392134,
+      "mimetype": "video/quicktime",
+      "parts": []
+    }
+  ],
+  "parts_note": "Big files are split: join with  cat <path>.part* > <path>  (parts sort correctly).",
+  "odoo_url": "https://avandflow.com/odoo/avand-studio/18",
+  "protocol": "Put edited files in edited_dir (files over 95 MB as name.part001, name.part002 ...), then write edited_dir/done.json ({\"notes\": \"...\", \"caption\": \"...\", \"hashtags\": \"...\"}) as the LAST step."
+}

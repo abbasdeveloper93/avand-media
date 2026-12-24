@@ -1,7 +1,7 @@
 {
   "ref": "AVS-0018",
   "title": "IMG_4847",
-  "at": "2026-12-24 15:23:39",
+  "at": "2026-12-24 15:24:43",
   "files": [
     {
       "name": "IMG_4847.mov",
@@ -31,20 +31,25 @@
       "name": "IMG_4849.mov",
       "size": 45433164,
       "parts_total": 2,
-      "parts_done": 0,
+      "parts_done": 2,
       "part_size": 41943040,
-      "part_shas": [],
+      "part_shas": [
+        "a7f53bfb1bb713a21cdf9bfbaa0dbb2825e95366",
+        "c41d9ac861d7ee38d94dea390fd7070344153eb7"
+      ],
       "path": "studio/AVS-0018/raw/r1_03_IMG_4849.mov",
-      "state": "pending",
+      "state": "done",
       "error": null
     },
     {
       "name": "IMG_4850.mov",
       "size": 41684865,
       "parts_total": 1,
-      "parts_done": 0,
+      "parts_done": 1,
       "part_size": 41943040,
-      "part_shas": [],
+      "part_shas": [
+        "b9e90d14f9f83a98a76e6562155a73116f710b65"
+      ],
       "path": "studio/AVS-0018/raw/r1_04_IMG_4850.mov",
       "state": "pending",
       "error": null
@@ -105,5 +110,5 @@
       "error": null
     }
   ],
-  "error": "IMG_4848.mov: ارتباط با GitHub برقرار نشد: ('Connection aborted.', TimeoutError('The write operation timed out'))"
+  "error": null
 }

@@ -1,7 +1,7 @@
 {
   "ref": "AVS-0019",
   "title": "IMG_4861",
-  "at": "2026-12-24 22:22:02",
+  "at": "2026-12-24 22:22:13",
   "files": [
     {
       "name": "IMG_4861.mov",
@@ -111,10 +111,11 @@
       "name": "IMG_4877.mov",
       "size": 57975036,
       "parts_total": 2,
-      "parts_done": 1,
+      "parts_done": 2,
       "part_size": 41943040,
       "part_shas": [
-        "1efd3ce4e011021187e97a6a0780f339517dbec0"
+        "1efd3ce4e011021187e97a6a0780f339517dbec0",
+        "9fcf60c27129586f0947146df8025b1d039a9cf4"
       ],
       "path": "studio/AVS-0019/raw/r1_09_IMG_4877.mov",
       "state": "pending",

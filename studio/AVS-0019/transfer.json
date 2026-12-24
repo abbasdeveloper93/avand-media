@@ -1,7 +1,7 @@
 {
   "ref": "AVS-0019",
   "title": "IMG_4861",
-  "at": "2026-12-24 22:19:36",
+  "at": "2026-12-24 22:19:55",
   "files": [
     {
       "name": "IMG_4861.mov",
@@ -68,9 +68,11 @@
       "name": "IMG_4870.mov",
       "size": 27181345,
       "parts_total": 1,
-      "parts_done": 0,
+      "parts_done": 1,
       "part_size": 41943040,
-      "part_shas": [],
+      "part_shas": [
+        "f974a32cb5cab298ca8082aa9b5861bf14633928"
+      ],
       "path": "studio/AVS-0019/raw/r1_06_IMG_4870.mov",
       "state": "pending",
       "error": null
@@ -109,5 +111,5 @@
       "error": null
     }
   ],
-  "error": "IMG_4869.mov: GitHub 504: We couldn't respond to your request in time. Sorry about that. Please try resubmitting your request and contact us if the problem persists."
+  "error": null
 }

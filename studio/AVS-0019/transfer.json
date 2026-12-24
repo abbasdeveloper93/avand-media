@@ -1,39 +1,45 @@
 {
   "ref": "AVS-0019",
   "title": "IMG_4861",
-  "at": "2026-12-24 22:17:55",
+  "at": "2026-12-24 22:19:05",
   "files": [
     {
       "name": "IMG_4861.mov",
       "size": 31294254,
       "parts_total": 1,
-      "parts_done": 0,
+      "parts_done": 1,
       "part_size": 41943040,
-      "part_shas": [],
+      "part_shas": [
+        "5dc47614b537a8534e105aec12f0c1836b5c5042"
+      ],
       "path": "studio/AVS-0019/raw/r1_01_IMG_4861.mov",
-      "state": "pending",
+      "state": "done",
       "error": null
     },
     {
       "name": "IMG_4863.mov",
       "size": 27815108,
       "parts_total": 1,
-      "parts_done": 0,
+      "parts_done": 1,
       "part_size": 41943040,
-      "part_shas": [],
+      "part_shas": [
+        "3a670f98daa8ffccb62926bad7efb4057e0d398a"
+      ],
       "path": "studio/AVS-0019/raw/r1_02_IMG_4863.mov",
-      "state": "pending",
+      "state": "done",
       "error": null
     },
     {
       "name": "IMG_4867.mov",
       "size": 33565842,
       "parts_total": 1,
-      "parts_done": 0,
+      "parts_done": 1,
       "part_size": 41943040,
-      "part_shas": [],
+      "part_shas": [
+        "7b921e1ae10e2e626668853fb9ab14c2397dd611"
+      ],
       "path": "studio/AVS-0019/raw/r1_03_IMG_4867.mov",
-      "state": "pending",
+      "state": "done",
       "error": null
     },
     {
@@ -44,8 +50,8 @@
       "part_size": 41943040,
       "part_shas": [],
       "path": "studio/AVS-0019/raw/r1_04_IMG_4868.mov",
-      "state": "pending",
-      "error": null
+      "state": "error",
+      "error": "GitHub 502: Server Error"
     },
     {
       "name": "IMG_4869.mov",
@@ -103,5 +109,5 @@
       "error": null
     }
   ],
-  "error": null
+  "error": "IMG_4868.mov: GitHub 502: Server Error"
 }

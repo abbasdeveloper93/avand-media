@@ -1,59 +1,71 @@
 {
   "ref": "AVS-0020",
   "title": "IMG_4950",
-  "at": "2026-12-27 09:39:33",
+  "at": "2026-12-27 09:41:51",
   "files": [
     {
       "name": "IMG_4950.mov",
       "size": 63379340,
       "parts_total": 2,
-      "parts_done": 0,
+      "parts_done": 2,
       "part_size": 41943040,
-      "part_shas": [],
+      "part_shas": [
+        "d85f0d6d47fc705f7636bc5faa84283510b64f5a",
+        "c0d7ee869c4943c5376a1fa33c38ebea3b591a48"
+      ],
       "path": "studio/AVS-0020/raw/r1_01_IMG_4950.mov",
-      "state": "pending",
+      "state": "done",
       "error": null
     },
     {
       "name": "IMG_4952.mov",
       "size": 65467288,
       "parts_total": 2,
-      "parts_done": 0,
+      "parts_done": 2,
       "part_size": 41943040,
-      "part_shas": [],
+      "part_shas": [
+        "94690e233986733dc48a5ebe94322b770b076027",
+        "c97d812d4aa2bb15e666e1766bd9bbefee834663"
+      ],
       "path": "studio/AVS-0020/raw/r1_02_IMG_4952.mov",
-      "state": "pending",
+      "state": "done",
       "error": null
     },
     {
       "name": "IMG_4953.mov",
       "size": 39386320,
       "parts_total": 1,
-      "parts_done": 0,
+      "parts_done": 1,
       "part_size": 41943040,
-      "part_shas": [],
+      "part_shas": [
+        "70efc6a278bfc2f2cc8dfac0de16b4599d8f9279"
+      ],
       "path": "studio/AVS-0020/raw/r1_03_IMG_4953.mov",
-      "state": "pending",
+      "state": "done",
       "error": null
     },
     {
       "name": "IMG_4956.mov",
       "size": 29286019,
       "parts_total": 1,
-      "parts_done": 0,
+      "parts_done": 1,
       "part_size": 41943040,
-      "part_shas": [],
+      "part_shas": [
+        "b9e0a20bce0d6e8414c6c60dff76e5c913549e8c"
+      ],
       "path": "studio/AVS-0020/raw/r1_04_IMG_4956.mov",
-      "state": "pending",
+      "state": "done",
       "error": null
     },
     {
       "name": "IMG_4957.mov",
       "size": 78870680,
       "parts_total": 2,
-      "parts_done": 0,
+      "parts_done": 1,
       "part_size": 41943040,
-      "part_shas": [],
+      "part_shas": [
+        "18d72901a54e23d50ccd7923c1b8198bd81b150a"
+      ],
       "path": "studio/AVS-0020/raw/r1_05_IMG_4957.mov",
       "state": "pending",
       "error": null

@@ -1,7 +1,7 @@
 {
   "ref": "AVS-0020",
   "title": "IMG_4950",
-  "at": "2026-12-27 09:43:06",
+  "at": "2026-12-27 09:43:42",
   "files": [
     {
       "name": "IMG_4950.mov",
@@ -88,10 +88,11 @@
       "name": "IMG_4959.mov",
       "size": 83319743,
       "parts_total": 2,
-      "parts_done": 1,
+      "parts_done": 2,
       "part_size": 41943040,
       "part_shas": [
-        "52cbaeb9759969327041f7e6d496ff9b0a8d896a"
+        "52cbaeb9759969327041f7e6d496ff9b0a8d896a",
+        "75e6641f07b52e71270ed0373af9a1ce42c5ba57"
       ],
       "path": "studio/AVS-0020/raw/r1_07_IMG_4959.mov",
       "state": "pending",
